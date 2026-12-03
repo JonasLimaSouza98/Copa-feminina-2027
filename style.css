@@ -166,6 +166,13 @@ main {
     font-size: 24px;
 }
 
+#contagem > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
 #contagem > div > div {
     background: #FFFFFF;
     border: 1px solid #BDBDBD;
